@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowRight, FileDown, Github, Linkedin, Mail } from "lucide-react";
+import { Button } from "../ui/button";
 
 const ContactSection = () => {
   return (
@@ -21,9 +22,10 @@ const ContactSection = () => {
               Let's Build Something <span className="text-gradient">Great</span>
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              I'm currently open to new opportunities where I can lead frontend teams, 
-              architect scalable solutions, and make a meaningful impact. Whether you're 
-              a recruiter, hiring manager, or founder—I'd love to connect.
+              I'm currently open to new opportunities where I can lead frontend
+              teams, architect scalable solutions, and make a meaningful impact.
+              Whether you're a recruiter, hiring manager, or founder—I'd love to
+              connect.
             </p>
           </div>
 
@@ -42,7 +44,9 @@ const ContactSection = () => {
                 <Mail className="w-7 h-7 text-primary" />
               </div>
               <h3 className="font-semibold text-lg mb-2">Email Me</h3>
-              <p className="text-sm text-muted-foreground mb-3">Direct conversation</p>
+              <p className="text-sm text-muted-foreground mb-3">
+                Direct conversation
+              </p>
               <span className="text-primary text-sm font-medium inline-flex items-center gap-1 group-hover:gap-2 transition-all">
                 Send Email <ArrowRight className="w-4 h-4" />
               </span>
@@ -63,7 +67,9 @@ const ContactSection = () => {
                 <Linkedin className="w-7 h-7 text-primary" />
               </div>
               <h3 className="font-semibold text-lg mb-2">LinkedIn</h3>
-              <p className="text-sm text-muted-foreground mb-3">Professional profile</p>
+              <p className="text-sm text-muted-foreground mb-3">
+                Professional profile
+              </p>
               <span className="text-primary text-sm font-medium inline-flex items-center gap-1 group-hover:gap-2 transition-all">
                 Connect <ArrowRight className="w-4 h-4" />
               </span>
@@ -71,7 +77,7 @@ const ContactSection = () => {
 
             {/* GitHub */}
             <motion.a
-              href="https://github.com/akshaymalik"
+              href="#"
               target="_blank"
               rel="noopener noreferrer"
               initial={{ opacity: 0, y: 20 }}
@@ -99,24 +105,50 @@ const ContactSection = () => {
             transition={{ delay: 0.4, duration: 0.5 }}
             className="card-gradient p-8 rounded-2xl border border-border/50 max-w-2xl mx-auto"
           >
-            <h3 className="font-semibold text-gradient text-lg mb-4">Quick Facts for Recruiters</h3>
+            <h3 className="font-semibold text-gradient text-lg mb-4">
+              Quick Facts for Recruiters
+            </h3>
             <div className="grid sm:grid-cols-2 gap-4 text-left text-sm">
               <div className="flex items-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-primary" />
-                <span className="text-muted-foreground"><span className="text-foreground">Experience:</span> 5.5+ years</span>
+                <span className="text-muted-foreground">
+                  <span className="text-foreground">Experience:</span> 5.5+
+                  years
+                </span>
               </div>
               <div className="flex items-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-primary" />
-                <span className="text-muted-foreground"><span className="text-foreground">Current Level:</span> SDE-II</span>
+                <span className="text-muted-foreground">
+                  <span className="text-foreground">Current Level:</span> SDE-II
+                </span>
               </div>
               <div className="flex items-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-primary" />
-                <span className="text-muted-foreground"><span className="text-foreground">Location:</span> Dehradun, India</span>
+                <span className="text-muted-foreground">
+                  <span className="text-foreground">Location:</span> Dehradun,
+                  India
+                </span>
               </div>
               <div className="flex items-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-primary" />
-                <span className="text-muted-foreground"><span className="text-foreground">Domains:</span> FinTech, IoT, Enterprise</span>
+                <span className="text-muted-foreground">
+                  <span className="text-foreground">Domains:</span> FinTech,
+                  IoT, Enterprise
+                </span>
               </div>
+            </div>
+            <div>
+              <Button variant="heroOutline" size="lg" asChild>
+                <a
+                  href="/Akshay_Malik_Senior_Frontend_Engineer.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 mt-6 text-primary"
+                >
+                  <FileDown className="w-6 h-6" />
+                  <span>Download Resume</span>
+                </a>
+              </Button>
             </div>
           </motion.div>
         </motion.div>

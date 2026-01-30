@@ -1,6 +1,5 @@
-
 import { motion } from "framer-motion";
-import { ArrowDown, Linkedin, Mail } from "lucide-react";
+import { ArrowDown, FileDown, Linkedin, Mail } from "lucide-react";
 import { Button } from "../ui/button";
 
 const HeroSection = () => {
@@ -14,12 +13,12 @@ const HeroSection = () => {
       </div>
 
       {/* Grid pattern overlay */}
-      <div 
+      <div
         className="absolute inset-0 opacity-[0.03]"
         style={{
           backgroundImage: `linear-gradient(hsl(var(--foreground)) 1px, transparent 1px),
                            linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px)`,
-          backgroundSize: '60px 60px'
+          backgroundSize: "60px 60px",
         }}
       />
 
@@ -36,8 +35,10 @@ const HeroSection = () => {
             transition={{ delay: 0.2, duration: 0.5 }}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8"
           >
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            <span className="text-sm text-muted-foreground">Available for opportunities</span>
+            <span className="w-2 h-2 rounded-full bg-green-600 animate-pulse" />
+            <span className="text-sm text-muted-foreground">
+              Available for opportunities
+            </span>
           </motion.div>
 
           {/* Main heading */}
@@ -62,9 +63,11 @@ const HeroSection = () => {
             transition={{ delay: 0.4, duration: 0.6 }}
             className="text-lg text-muted-foreground/80 mb-10 max-w-2xl mx-auto leading-relaxed"
           >
-            5.5+ years building enterprise <span className="text-primary">FinTech</span> & <span className="text-primary">IoT SaaS</span> products. 
-            Expert in React, TypeScript, and scalable frontend architectures. 
-            Led teams of 8–10 engineers delivering secure, high-performance systems.
+            5.5+ years building enterprise{" "}
+            <span className="text-primary">FinTech</span> &{" "}
+            <span className="text-primary">IoT SaaS</span> products. Expert in
+            React, TypeScript, and scalable frontend architectures. Led teams of
+            8–10 engineers delivering secure, high-performance systems.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -72,7 +75,7 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.6 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center mb-12"
+            className="flex flex-col sm:flex-row gap-4 justify-center mb-10"
           >
             <Button variant="hero" size="xl" asChild>
               <a href="#contact">
@@ -81,9 +84,7 @@ const HeroSection = () => {
               </a>
             </Button>
             <Button variant="heroOutline" size="xl" asChild>
-              <a href="#projects">
-                View My Work
-              </a>
+              <a href="#projects">View My Work</a>
             </Button>
           </motion.div>
 
@@ -108,6 +109,18 @@ const HeroSection = () => {
             >
               <Mail className="w-5 h-5" />
             </a>
+
+            <Button variant="hero" size="lg" asChild>
+              <a
+                href="/Akshay_Malik_Senior_Frontend_Engineer.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-primary"
+              >
+                <FileDown className="w-6 h-6" />
+                <span>Download Resume</span>
+              </a>
+            </Button>
           </motion.div>
         </motion.div>
       </div>
@@ -117,9 +130,12 @@ const HeroSection = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1, duration: 0.6 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        className="absolute bottom-0 left-1/2 -translate-x-1/2"
       >
-        <a href="#about" className="flex flex-col items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
+        <a
+          href="#about"
+          className="flex flex-col items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
+        >
           <span className="text-sm">Scroll to explore</span>
           <ArrowDown className="w-5 h-5 animate-bounce" />
         </a>
