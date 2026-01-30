@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Linkedin, Mail } from "lucide-react";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -19,7 +19,7 @@ const Footer = () => {
 
           {/* Social Links */}
           <div className="flex items-center gap-4">
-            <a
+            {/* <a
               href="https://github.com/akshaymalik"
               target="_blank"
               rel="noopener noreferrer"
@@ -27,9 +27,9 @@ const Footer = () => {
               aria-label="GitHub"
             >
               <Github className="w-5 h-5" />
-            </a>
+            </a> */}
             <a
-              href="https://linkedin.com/in/akshaymalik"
+              href="https://www.linkedin.com/in/akshaymalik2"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent transition-all"
