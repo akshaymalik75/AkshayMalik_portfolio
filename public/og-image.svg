@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1418"/>
+      <stop offset="100%" stop-color="#08090c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#facc15" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#facc15" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#facc15" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ea8b15"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1f25"/>
+      <stop offset="100%" stop-color="#0f1418"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Status pill -->
+  <g transform="translate(80, 110)">
+    <rect x="0" y="0" width="380" height="44" rx="22" fill="#1a1f25" stroke="#2a3038" stroke-width="1"/>
+    <circle cx="22" cy="22" r="5" fill="#22c55e"/>
+    <text x="40" y="29" fill="#a8b2bc" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="16" font-weight="500">
+      Currently leading UI on Deltek Cobra
+    </text>
+  </g>
+
+  <!-- Heading -->
+  <text x="80" y="240" fill="#f0f4f8" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">
+    Akshay Malik
+  </text>
+  <text x="80" y="320" fill="url(#gold)" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">
+    Senior Frontend Engineer
+  </text>
+
+  <!-- Subline -->
+  <text x="80" y="378" fill="#a8b2bc" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="22" font-weight="400">
+    React · TypeScript · AI-Augmented Workflows · Enterprise SaaS
+  </text>
+
+  <!-- Stat cards -->
+  <g transform="translate(80, 430)">
+    <g>
+      <rect x="0" y="0" width="220" height="120" rx="16" fill="url(#card)" stroke="#2a3038" stroke-width="1"/>
+      <text x="20" y="60" fill="url(#gold)" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="44" font-weight="700">~3×</text>
+      <text x="20" y="92" fill="#a8b2bc" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="14">Faster UI delivery</text>
+    </g>
+    <g transform="translate(240, 0)">
+      <rect x="0" y="0" width="220" height="120" rx="16" fill="url(#card)" stroke="#2a3038" stroke-width="1"/>
+      <text x="20" y="60" fill="url(#gold)" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="44" font-weight="700">5.5+ yrs</text>
+      <text x="20" y="92" fill="#a8b2bc" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="14">Frontend engineering</text>
+    </g>
+    <g transform="translate(480, 0)">
+      <rect x="0" y="0" width="220" height="120" rx="16" fill="url(#card)" stroke="#2a3038" stroke-width="1"/>
+      <text x="20" y="60" fill="url(#gold)" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="44" font-weight="700">8–10</text>
+      <text x="20" y="92" fill="#a8b2bc" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="14">Engineers led</text>
+    </g>
+  </g>
+
+  <!-- Decorative cube on right -->
+  <g transform="translate(900, 215)">
+    <rect x="-90" y="-90" width="180" height="180" rx="22" fill="url(#card)" stroke="#facc15" stroke-opacity="0.4" stroke-width="1.5" transform="rotate(-12)"/>
+    <rect x="-70" y="-70" width="180" height="180" rx="22" fill="#0f1418" fill-opacity="0.85" stroke="#facc15" stroke-opacity="0.55" stroke-width="1.5" transform="rotate(8)"/>
+    <g transform="rotate(8) translate(20, 20)">
+      <text fill="#facc15" font-family="-apple-system, Segoe UI, Inter, sans-serif" font-size="56" font-weight="800" text-anchor="middle">A</text>
+      <text y="14" fill="#a8b2bc" font-family="ui-monospace, Menlo, monospace" font-size="12" text-anchor="middle">.dev</text>
+    </g>
+  </g>
+
+  <!-- Domain stamp bottom-right -->
+  <text x="1120" y="585" fill="#6b7480" font-family="ui-monospace, Menlo, monospace" font-size="14" text-anchor="end">
+    akshaymalik.dev
+  </text>
+</svg>

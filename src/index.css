@@ -1,46 +1,103 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Akshay Malik Portfolio - Sophisticated Dark Theme Design System */
+/* Akshay Malik Portfolio - Dual Theme Design System */
 
 @layer base {
   :root {
-    /* Dark sophisticated theme - default */
+    /* Light theme - cool warm-paper feel */
+    --background: 40 30% 98%;
+    --foreground: 220 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 12%;
+
+    /* Accent: Warm gold/amber — works on both themes */
+    --primary: 32 92% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 95%;
+    --secondary-foreground: 220 25% 18%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 12% 42%;
+
+    --accent: 220 14% 92%;
+    --accent-foreground: 220 25% 12%;
+
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 14% 88%;
+    --input: 220 14% 88%;
+    --ring: 32 92% 48%;
+
+    --radius: 0.75rem;
+
+    /* Custom design tokens — light */
+    --gradient-primary: linear-gradient(
+      135deg,
+      hsl(38, 92%, 50%) 0%,
+      hsl(28, 88%, 45%) 100%
+    );
+    --gradient-subtle: linear-gradient(
+      180deg,
+      hsl(40, 30%, 99%) 0%,
+      hsl(40, 20%, 96%) 100%
+    );
+    --gradient-card: linear-gradient(
+      145deg,
+      hsl(0, 0%, 100%) 0%,
+      hsl(220, 16%, 97%) 100%
+    );
+    --gradient-hero: radial-gradient(
+      ellipse at 50% 0%,
+      hsl(40, 35%, 96%) 0%,
+      hsl(40, 30%, 99%) 70%
+    );
+
+    --shadow-glow: 0 0 60px -15px hsl(38, 92%, 48%, 0.30);
+    --shadow-card: 0 25px 50px -12px hsl(220, 25%, 30%, 0.10);
+    --shadow-soft: 0 10px 40px -10px hsl(220, 25%, 30%, 0.08);
+
+    /* Icon-contrast: monochrome icons (Next.js, GitHub) need to flip with theme */
+    --icon-contrast: #1a1f25;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
     --background: 220 20% 6%;
     --foreground: 210 20% 95%;
-
     --card: 220 18% 10%;
     --card-foreground: 210 20% 95%;
-
     --popover: 220 18% 10%;
     --popover-foreground: 210 20% 95%;
-
-    /* Accent: Warm gold/amber for impact */
     --primary: 38 92% 55%;
     --primary-foreground: 220 20% 6%;
-
     --secondary: 220 16% 16%;
     --secondary-foreground: 210 20% 85%;
-
     --muted: 220 14% 14%;
     --muted-foreground: 215 15% 55%;
-
     --accent: 220 16% 18%;
     --accent-foreground: 210 20% 95%;
-
     --destructive: 0 72% 51%;
     --destructive-foreground: 210 20% 95%;
-
     --border: 220 14% 18%;
     --input: 220 14% 18%;
     --ring: 38 92% 55%;
 
-    --radius: 0.75rem;
-
-    /* Custom design tokens */
     --gradient-primary: linear-gradient(
       135deg,
       hsl(38, 92%, 55%) 0%,
@@ -66,37 +123,8 @@
     --shadow-card: 0 25px 50px -12px hsl(220, 20%, 0%, 0.5);
     --shadow-soft: 0 10px 40px -10px hsl(220, 20%, 0%, 0.3);
 
-    --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
-  }
+    --icon-contrast: #ffffff;
 
-  .dark {
-    /* Same as root - dark by default */
-    --background: 220 20% 6%;
-    --foreground: 210 20% 95%;
-    --card: 220 18% 10%;
-    --card-foreground: 210 20% 95%;
-    --popover: 220 18% 10%;
-    --popover-foreground: 210 20% 95%;
-    --primary: 38 92% 55%;
-    --primary-foreground: 220 20% 6%;
-    --secondary: 220 16% 16%;
-    --secondary-foreground: 210 20% 85%;
-    --muted: 220 14% 14%;
-    --muted-foreground: 215 15% 55%;
-    --accent: 220 16% 18%;
-    --accent-foreground: 210 20% 95%;
-    --destructive: 0 72% 51%;
-    --destructive-foreground: 210 20% 95%;
-    --border: 220 14% 18%;
-    --input: 220 14% 18%;
-    --ring: 38 92% 55%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -120,6 +148,9 @@
   body {
     @apply bg-background text-foreground antialiased;
     font-family: "Inter", system-ui, sans-serif;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
   }
 
   h1,
@@ -177,13 +208,194 @@
 
 .name-luxury {
   @apply inline-block bg-clip-text text-transparent font-extrabold tracking-wide;
-  background-image: linear-gradient(
-    135deg,
-    #facc15,
-    #eab308,
-    #fde047
+  background-image: var(--gradient-primary);
+  text-shadow: 0 0 20px hsl(var(--primary) / 0.25);
+}
+
+/* ============================================
+   3D Animation System
+   ============================================ */
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.perspective-1500 {
+  perspective: 1500px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Tilt-on-hover card — applied to a wrapper, child gets the depth */
+.tilt-card {
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+  will-change: transform;
+}
+
+.tilt-card:hover {
+  transform: rotateX(6deg) rotateY(-8deg) translateZ(20px);
+}
+
+.tilt-card:hover .tilt-shine {
+  opacity: 1;
+}
+
+.tilt-shine {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    hsl(38, 92%, 55%, 0.12) 50%,
+    transparent 70%
   );
-  text-shadow: 0 0 20px rgba(250, 204, 21, 0.25);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+/* Floating orbit ring */
+@keyframes orbit-rotate {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes orbit-rotate-reverse {
+  from {
+    transform: rotateY(360deg) rotateX(15deg);
+  }
+  to {
+    transform: rotateY(0deg) rotateX(15deg);
+  }
+}
+
+.animate-orbit {
+  animation: orbit-rotate 24s linear infinite;
+  transform-style: preserve-3d;
+}
+
+.animate-orbit-reverse {
+  animation: orbit-rotate-reverse 32s linear infinite;
+  transform-style: preserve-3d;
+}
+
+/* Counter-rotate to keep icons facing camera */
+@keyframes counter-spin {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(-360deg);
+  }
+}
+
+.counter-spin {
+  animation: counter-spin 24s linear infinite;
+}
+
+/* Floating cube (hero centerpiece) */
+@keyframes float-cube {
+  0%,
+  100% {
+    transform: rotateX(-20deg) rotateY(0deg) translateY(0px);
+  }
+  50% {
+    transform: rotateX(-20deg) rotateY(180deg) translateY(-15px);
+  }
+}
+
+.animate-float-cube {
+  animation: float-cube 12s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.cube {
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.cube-face {
+  position: absolute;
+  inset: 0;
+  border: 1px solid hsl(var(--primary) / 0.4);
+  background: linear-gradient(
+    145deg,
+    hsl(var(--card) / 0.9),
+    hsl(var(--background) / 0.85)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 30px hsl(var(--primary) / 0.1) inset;
+}
+
+/* Floating glow blobs */
+@keyframes blob-float {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(20px, -30px) scale(1.1);
+  }
+  66% {
+    transform: translate(-15px, 20px) scale(0.95);
+  }
+}
+
+.animate-blob {
+  animation: blob-float 18s ease-in-out infinite;
+}
+
+/* Shimmering text underline for emphasis */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.text-shimmer {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--primary) / 0.3),
+    hsl(var(--primary)),
+    hsl(var(--primary) / 0.3)
+  );
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: shimmer 3s linear infinite;
+}
+
+/* Reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit,
+  .animate-orbit-reverse,
+  .counter-spin,
+  .animate-float-cube,
+  .animate-blob,
+  .text-shimmer {
+    animation: none;
+  }
+  .tilt-card:hover {
+    transform: none;
+  }
 }
 
 

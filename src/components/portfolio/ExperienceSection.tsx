@@ -3,46 +3,60 @@ import { Building2, Calendar, MapPin } from "lucide-react";
 
 const experiences = [
   {
-    company: "Byteridge",
-    role: "SDE 2",
-    period: "September 2024 - Present",
+    company: "Byteridge (Vendor at Deltek)",
+    role: "SDE 2 / Senior Frontend Engineer",
+    period: "Nov 2025 – Present",
     location: "India",
-    project: "CollectLogic - Enterprise FinTech SaaS Platform",
+    project: "Deltek Cobra — Enterprise Project Cost Management Platform",
     highlights: [
-      "Leading frontend development for a team of 8–10 engineers, owning architecture, code quality, and delivery",
-      "Built enterprise FinTech dashboards handling sensitive financial data across 10+ production screens",
-      "Designed reusable React + TypeScript component systems, reducing UI code duplication by 60-70%",
-      "Migrated tables from Fluent UI to ag-Grid, enabling handling of 10k+ row datasets",
-      "Built end-to-end payment workflows supporting critical FinTech transaction flows"
-    ]
+      "Architected an AI-augmented frontend development workflow using Claude Code that has accelerated UI delivery roughly 3x versus the team's previous baseline",
+      "Built and maintained a library of custom Claude Code skills, agents, and a project CLAUDE.md encoding Cobra's architectural conventions, design system rules, and coding standards",
+      "Integrated Azure DevOps and Figma MCP servers so Claude Code reads tickets and fetches design specs directly — eliminating handoff friction between design, PM, and engineering",
+      "Designed /pre-pr-review (automated PR review against perf, a11y, and coding-standard checks) and /ship (full ship workflow: pre-PR review, build verification, screenshot capture, PR creation)",
+      "Continue to deliver production frontend features alongside the tooling work, owning the full quality bar from design fidelity to merge",
+    ],
   },
   {
     company: "Byteridge",
-    role: "SDE 2",
-    period: "August 2023 - August 2024",
+    role: "SDE 2 / Senior Frontend Engineer",
+    period: "Nov 2024 – Nov 2025",
     location: "India",
-    project: "DeviceThread - IoT Operations & Smart Property SaaS",
+    project: "CollectLogic — Enterprise FinTech SaaS Platform",
     highlights: [
-      "Led frontend development for an enterprise IoT platform managing smart locks, TVs, and in-room devices",
-      "Built UI workflows integrated with hotel reservations for automated smart-lock access",
-      "Led complete redesign of legacy frontend architecture with reusable components and custom hooks",
-      "Reduced frontend codebase by ~60%, significantly improving maintainability and developer onboarding",
-      "Improved application performance by simplifying component logic and standardizing design patterns"
-    ]
+      "Led a frontend team of 8–10 engineers — owning code reviews, task allocation, mentorship, and release quality across the SaaS suite",
+      "Designed a reusable React + TypeScript component system that reduced UI code duplication by an estimated 60–70% across 10+ production screens handling sensitive financial data",
+      "Drove an application-wide migration of ~90–95 tables from Fluent UI to ag-Grid, unlocking advanced filtering, sorting, and high-volume dataset handling (10k+ rows)",
+      "Built end-to-end payment workflows — payment creation, multiple payment-method support, and processing flows — through tightly coordinated API integration",
+      "Implemented server-side pagination, search, and sorting patterns; resolved race conditions and async-state bugs across high-interaction workflows",
+      "Mentored two early-career engineers struggling with delivery quality until both were shipping at the team's standard",
+    ],
+  },
+  {
+    company: "Byteridge",
+    role: "SDE 2 / Senior Frontend Engineer",
+    period: "Aug 2023 – Aug 2024",
+    location: "India",
+    project: "DeviceThread — IoT Operations & Smart Property SaaS",
+    highlights: [
+      "Led frontend for an enterprise IoT platform deployed across 8–10 hotels, controlling smart locks, Smart TVs, and in-room devices integrated with hotel reservation systems",
+      "Owned UI workflows for automated smart-lock provisioning, Smart TV setup, and smart-remote configuration, all driven by hotel reservation events",
+      "Led a full frontend redesign of the legacy codebase, replacing fragmented code with reusable components, custom hooks, and shared utilities",
+      "Reduced the frontend codebase by an estimated ~60%, improving maintainability and onboarding time for new engineers",
+      "Eliminated UI glitches during data load and reduced API calls through better caching and state design",
+    ],
   },
   {
     company: "Infosys",
     role: "Technology Analyst",
-    period: "November 2019 - August 2023",
+    period: "Nov 2019 – Aug 2023",
     location: "India",
-    project: "The Hartford – Enterprise Claims Management System",
+    project: "The Hartford — Enterprise Claims Management",
     highlights: [
-      "Contributed to frontend development of an enterprise-scale claims management system",
-      "Developed and maintained reusable UI components following enterprise coding standards",
-      "Collaborated with cross-functional teams including backend, QA, and business stakeholders",
-      "Gained experience on large-scale enterprise systems, release processes, and production support"
-    ]
-  }
+      "Frontend engineer on a large-scale claims management system used by internal business users at production scale",
+      "Built and maintained reusable UI components within enterprise coding standards",
+      "Gained foundational experience in release processes, production support, and cross-functional delivery",
+    ],
+  },
 ];
 
 const ExperienceSection = () => {
@@ -66,9 +80,9 @@ const ExperienceSection = () => {
           </div>
 
           {/* Timeline */}
-          <div className="relative">
+          <div className="relative perspective-1000">
             {/* Timeline line */}
-            <div className="absolute left-0 md:left-8 top-0 bottom-0 w-px bg-border" />
+            <div className="absolute left-0 md:left-8 top-0 bottom-0 w-px bg-gradient-to-b from-primary/40 via-border to-transparent" />
 
             <div className="space-y-12">
               {experiences.map((exp, index) => (
@@ -81,13 +95,16 @@ const ExperienceSection = () => {
                   className="relative pl-8 md:pl-20"
                 >
                   {/* Timeline dot */}
-                  <div className="absolute left-0 md:left-8 top-2 w-3 h-3 -translate-x-1/2 rounded-full bg-primary ring-4 ring-background" />
+                  <div className="absolute left-0 md:left-8 top-2 w-3 h-3 -translate-x-1/2 rounded-full bg-primary ring-4 ring-background shadow-[0_0_20px_hsl(var(--primary))]" />
 
-                  <div className="card-gradient p-6 lg:p-8 rounded-2xl border border-border/50 hover:border-primary/30 transition-all duration-300">
+                  <div className="tilt-card relative card-gradient p-6 lg:p-8 rounded-2xl border border-border/50 hover:border-primary/40 transition-all duration-300 overflow-hidden">
+                    <span className="tilt-shine" />
                     {/* Header */}
-                    <div className="flex flex-wrap items-start justify-between gap-4 mb-4">
+                    <div className="relative flex flex-wrap items-start justify-between gap-4 mb-4">
                       <div>
-                        <h3 className="text-xl lg:text-2xl font-bold mb-1">{exp.role}</h3>
+                        <h3 className="text-xl lg:text-2xl font-bold mb-1">
+                          {exp.role}
+                        </h3>
                         <div className="flex items-center gap-2 text-primary">
                           <Building2 className="w-4 h-4" />
                           <span className="font-medium">{exp.company}</span>
@@ -106,15 +123,20 @@ const ExperienceSection = () => {
                     </div>
 
                     {/* Project name */}
-                    <p className="text-muted-foreground font-medium mb-4 font-mono text-sm">
+                    <p className="relative text-muted-foreground font-medium mb-4 font-mono text-sm">
                       {exp.project}
                     </p>
 
                     {/* Highlights */}
-                    <ul className="space-y-2">
+                    <ul className="relative space-y-2">
                       {exp.highlights.map((highlight, i) => (
-                        <li key={i} className="flex gap-3 text-muted-foreground">
-                          <span className="text-primary mt-1.5 flex-shrink-0">▹</span>
+                        <li
+                          key={i}
+                          className="flex gap-3 text-muted-foreground"
+                        >
+                          <span className="text-primary mt-1.5 flex-shrink-0">
+                            ▹
+                          </span>
                           <span>{highlight}</span>
                         </li>
                       ))}
