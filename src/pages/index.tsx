@@ -1,12 +1,30 @@
-import ContactSection from "..//components/portfolio/ContactSection";
-import ExperienceSection from "..//components/portfolio/ExperienceSection";
-import Footer from "..//components/portfolio/Footer";
-import HeroSection from "..//components/portfolio/HeroSection";
-import LeadershipSection from "..//components/portfolio/LeadershipSection";
-import Navigation from "..//components/portfolio/Navigation";
-import ProjectsSection from "..//components/portfolio/ProjectsSection";
-import SkillsSection from "..//components/portfolio/SkillsSection";
-import AboutSection from "../components/portfolio/AboutSection";
+import { lazy, Suspense } from "react";
+import HeroSection from "../components/portfolio/HeroSection";
+import Navigation from "../components/portfolio/Navigation";
+import StatsStrip from "../components/portfolio/StatsStrip";
+
+const AboutSection = lazy(() => import("../components/portfolio/AboutSection"));
+const SkillsSection = lazy(
+  () => import("../components/portfolio/SkillsSection"),
+);
+const AIWorkflowSection = lazy(
+  () => import("../components/portfolio/AIWorkflowSection"),
+);
+const ExperienceSection = lazy(
+  () => import("../components/portfolio/ExperienceSection"),
+);
+const ProjectsSection = lazy(
+  () => import("../components/portfolio/ProjectsSection"),
+);
+const LeadershipSection = lazy(
+  () => import("../components/portfolio/LeadershipSection"),
+);
+const ContactSection = lazy(
+  () => import("../components/portfolio/ContactSection"),
+);
+const Footer = lazy(() => import("../components/portfolio/Footer"));
+
+const SectionFallback = () => <div className="min-h-[400px]" />;
 
 const Index = () => {
   return (
@@ -14,14 +32,20 @@ const Index = () => {
       <Navigation />
       <main>
         <HeroSection />
-        <AboutSection />
-        <SkillsSection />
-        <ExperienceSection />
-        <ProjectsSection />
-        <LeadershipSection />
-        <ContactSection />
+        <StatsStrip />
+        <Suspense fallback={<SectionFallback />}>
+          <AboutSection />
+          <SkillsSection />
+          <AIWorkflowSection />
+          <ExperienceSection />
+          <ProjectsSection />
+          <LeadershipSection />
+          <ContactSection />
+        </Suspense>
       </main>
-      <Footer />
+      <Suspense fallback={null}>
+        <Footer />
+      </Suspense>
     </div>
   );
 };
