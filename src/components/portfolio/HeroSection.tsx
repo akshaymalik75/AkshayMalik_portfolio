@@ -1,5 +1,12 @@
 import { motion } from "framer-motion";
-import { ArrowDown, FileDown, Github, Linkedin, Mail, Sparkles } from "lucide-react";
+import {
+  ArrowDown,
+  FileDown,
+  Github,
+  Linkedin,
+  Mail,
+  Sparkles,
+} from "lucide-react";
 import { Button } from "../ui/button";
 import Hero3DScene from "./Hero3DScene";
 
@@ -30,22 +37,8 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="text-center lg:text-left"
+            className="text-center mt-5 lg:text-left"
           >
-            {/* Status badge */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 0.2, duration: 0.5 }}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8"
-            >
-              <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-              <span className="text-sm text-muted-foreground">
-                Currently leading UI on{" "}
-                <span className="text-foreground font-medium">Deltek Cobra</span>
-              </span>
-            </motion.div>
-
             {/* Main heading */}
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
               <span className="block text-foreground">Hi, I'm</span>
@@ -77,16 +70,28 @@ const HeroSection = () => {
               <span className="text-foreground font-medium">~3× faster</span>.
             </motion.p>
 
-            {/* AI workflow callout */}
+            {/* Status badge + AI workflow callout — single row, never wraps */}
             <motion.div
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.45, duration: 0.6 }}
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-primary/10 border border-primary/20 mb-10"
+              className="flex flex-nowrap gap-2.5 justify-center lg:justify-start items-center mb-10 overflow-x-auto"
             >
-              <Sparkles className="w-4 h-4 text-primary" />
-              <span className="text-sm text-muted-foreground">
-                Claude Code · MCP · Azure DevOps · Figma
+              <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass whitespace-nowrap flex-shrink-0">
+                <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
+                <span className="text-sm text-muted-foreground">
+                  Currently leading UI on{" "}
+                  <span className="text-foreground font-medium">
+                    Deltek Cobra
+                  </span>
+                </span>
+              </span>
+
+              <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-primary/10 border border-primary/20 whitespace-nowrap flex-shrink-0">
+                <Sparkles className="w-4 h-4 text-primary" />
+                <span className="text-sm text-muted-foreground">
+                  Claude Code · MCP · Azure DevOps · Figma
+                </span>
               </span>
             </motion.div>
 
